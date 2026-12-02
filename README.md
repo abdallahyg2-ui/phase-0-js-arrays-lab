@@ -56,3 +56,5 @@ By the end of this lab, you should be able to:
 5. **Remove a Product**
    - Write a function called `removeLastProduct` to remove the last product from the array.
 
+6. **Add a Product**
+   - Write a function called `addProduct` to add a product name to the end of the array.

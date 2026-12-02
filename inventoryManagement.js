@@ -1,12 +1,25 @@
-// Write your code here
+const products = ["Laptop", "Phone", "Headphones", "Monitor"];
 
+function logFirstProduct() {
+  console.log(products[0]);
+}
 
+function addProduct(product) {
+  products.push(product);
+}
 
-// Export the necessary parts for testing
+function updateProductName(index, name) {
+  products[index] = name;
+}
+
+function removeLastProduct() {
+  products.pop();
+}
+
 module.exports = {
-  logFirstProduct: typeof logFirstProduct !== 'undefined' ? logFirstProduct : undefined,
-  addProduct: typeof addProduct !== 'undefined' ? addProduct : undefined,
-  updateProductName: typeof updateProductName !== 'undefined' ? updateProductName : undefined,
-  removeLastProduct: typeof removeLastProduct !== 'undefined' ? removeLastProduct : undefined,
+  logFirstProduct,
+  addProduct,
+  updateProductName,
+  removeLastProduct,
   products
 };
